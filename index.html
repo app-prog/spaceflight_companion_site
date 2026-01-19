@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spaceflight Mechanics – Companion Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: #0b1020;
+      color: #e8eefc;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.4rem;
+    }
+
+    .subtitle {
+      opacity: 0.85;
+      margin-bottom: 1.5rem;
+    }
+
+    .card {
+      background: #121a33;
+      border: 1px solid #22304f;
+      border-radius: 14px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+
+    .actions {
+      margin: 24px 0;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      background: #2e6bff;
+      color: white;
+    }
+
+    .btn.secondary {
+      background: #22304f;
+    }
+
+    footer {
+      margin-top: 40px;
+      opacity: 0.75;
+      font-size: 0.9rem;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Spaceflight Mechanics – Companion Website</h1>
+    <p class="subtitle">
+      Companion resources for the textbook, including an interactive 3D orbital motion visualization tool.
+    </p>
+
+    <div class="actions">
+      <a class="btn" href="./tools/dist/" target="_blank" rel="noopener">
+        Launch 3D Orbit Tool
+      </a>
+      <a class="btn secondary" href="./legal/" target="_blank" rel="noopener">
+        Legal & Licenses
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>Interactive 3D Orbit Tool</h2>
+      <p>
+        This web-based tool visualizes two-body orbital motion using classical orbital elements
+        (<em>a</em>, <em>e</em>, <em>i</em>, Ω, ω, ν₀) with real-time interaction.
+        Distances are normalized by Earth radius.
+      </p>
+      <ul>
+        <li>No installation required (runs in a modern browser)</li>
+        <li>Designed for teaching and conceptual understanding</li>
+        <li>Suitable for classroom demonstrations and self-study</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Recommended citation</h2>
+      <p class="mono">
+        Kafafy, R., Abdelkhalek, O. & Okasha, M., <em>Spaceflight: Mechanics and Mission Analysis</em>, Companion Software, 2026.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>System requirements</h2>
+      <ul>
+        <li>Modern web browser (Chrome, Edge, Firefox, Safari)</li>
+        <li>JavaScript enabled</li>
+      </ul>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Raed Kafafy. Educational use only.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
